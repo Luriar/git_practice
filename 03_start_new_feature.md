@@ -12,7 +12,7 @@ echo "# my git practice" >> README.md
 git add README.md
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/{your-id}/my_git_practice.git
+git remote add origin https://github.com/Luriar/my_git_practice.git
 git push -u origin main
 ```
 
